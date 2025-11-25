@@ -1,0 +1,169 @@
+body {
+    background-color: rgb(203, 225, 245); /* Achtergrondkleur van de pagina */
+}
+
+.container {
+    width: 900px; /* Breedte van de container */
+    max-width: 90vw; /* Maximale breedte van de container */
+    margin: auto; /* Centraal uitlijnen */
+    padding-top: 10px; /* Bovenste padding */
+    transition: .5s; /* Overgangseffect voor animaties */
+}
+
+svg {
+    width: 30px; /* Breedte van SVG-iconen */
+}
+
+header {
+    display: flex; /* Flexbox voor header */
+    align-items: center; /* Verticaal centreren van items */
+    justify-content: space-between; /* Ruimte tussen items */
+    padding: 20px 0; /* Padding boven en onder */
+}
+
+header .icon-cart {
+    position: relative; /* Relatieve positionering voor het winkelwagentje */
+    cursor: pointer; /* Cursor verandert in pointer bij hover */
+}
+
+header .icon-cart span {
+    display: flex; /* Flexbox voor het aantal items */
+    width: 30px; /* Breedte van het aantal items */
+    height: 30px; /* Hoogte van het aantal items */
+    background-color: red; /* Achtergrondkleur van het aantal items */
+    justify-content: center; /* Horizontaal centreren */
+    align-items: center; /* Verticaal centreren */
+    color: #fff; /* Kleur van de tekst */
+    border-radius: 50%; /* Ronde hoeken */
+    position: absolute; /* Absolute positionering */
+    top: 50%; /* Verticaal centreren */
+    right: -20px; /* Plaatsing aan de rechterkant */
+}
+
+.cartTab {
+    color: #fff; /* Kleur van de tekst in de cartTab */
+    width: 400px; /* Breedte van de cartTab */
+    background-color: black; /* Achtergrondkleur van de cartTab */
+    position: fixed; /* Vaste positionering */
+    inset: 0 0 0 auto; /* Plaatsing van de cartTab */
+    display: grid; /* Grid layout voor cartTab */
+    grid-template-rows: 70px 1fr 70px; /* Rijen indelen */
+    transition: .5s; /* Overgangseffect voor animaties */
+    transform: translateX(100%); /* Startpositie buiten beeld */
+    overflow: hidden; /* Voorkom overflow */
+}
+
+.cartTab h1 {
+    padding: 20px; /* Padding voor de titel */
+    margin: 0; /* Geen marge */
+    font-weight: 300; /* Lichte lettertype gewicht */
+}
+
+.cartTab .btn {
+    display: grid; /* Grid layout voor knoppen */
+    grid-template-columns: repeat(2, 1fr); /* Twee kolommen */
+}
+
+.cartTab .btn button {
+    background-color: rgb(66, 218, 32); /* Achtergrondkleur van knoppen */
+    border: none; /* Geen rand */
+    font-family: cursive; /* Cursief lettertype */
+    font-weight: 500; /* Normaal gewicht */
+    cursor: pointer; /* Cursor verandert in pointer bij hover */
+}
+
+.cartTab .btn .close {
+    background-color: gray; /* Achtergrondkleur van de sluitknop */
+}
+
+body.showCart .cartTab {
+    transform: translateX(0); /* Toon de cartTab */
+}
+
+body.showCart .container {
+    transform: translateX(-250px); /* Verschuif de container bij het tonen van de cartTab */
+}
+
+.listProduct {
+    display: grid; /* Grid layout voor producten */
+    grid-template-columns: repeat(4, 1fr); /* Vier kolommen */
+    gap: 20px; /* Ruimte tussen producten */
+}
+
+.listProduct .item {
+    background-color: rgb(64, 126, 142); /* Achtergrondkleur van productitems */
+    padding: 10%; /* Padding voor productitems */
+    border-radius: 20px; /* Ronde hoeken */
+}
+
+.listProduct .item img {
+    width: 90%; /* Breedte van productafbeeldingen */
+    filter: drop-shadow(0 50px 20px #0009); /* Schaduw effect */
+}
+
+.listProduct .item h2 {
+    display: flex;
+    font-weight: 500; /* Normaal gewicht voor productnaam */
+    font-size: 100%; /* Grootte van de productnaam */
+}
+
+.listProduct .item .price {
+    letter-spacing: 1%; /* Ruimte tussen letters van de prijs */
+    font-size: small; /* Kleine lettergrootte voor de prijs */
+}
+
+.listProduct .item button {
+    background-color: black; /* Achtergrondkleur van de knop */
+    color:    white; /* Kleur van de tekst op de knop */
+    border-radius: 20px; /* Ronde hoeken voor de knop */
+    margin-top: 1%; /* Bovenste marge voor de knop */
+    border: none; /* Geen rand voor de knop */
+    cursor: pointer; /* Cursor verandert in pointer bij hover */
+}
+
+.listCart {
+    display: flex; /* Flexbox voor de lijst van winkelwagentje-items */
+    flex-direction: column; /* Kolomrichting voor de items */
+    gap: 10px; /* Ruimte tussen de items */
+    max-height: 300px; /* Maximale hoogte voor de lijst */
+    overflow-y: auto; /* Sta verticale scroll toe als de inhoud te hoog is */
+}
+
+.cart-item {
+    display: flex; /* Flexbox voor individuele cart-items */
+    align-items: center; /* Verticaal centreren van de inhoud */
+    justify-content: space-between; /* Ruimte tussen afbeelding en tekst */
+    padding: 10px; /* Padding voor cart-items */
+    background-color: black; /* Achtergrondkleur van cart-items */
+    border: 1px solid #ccc; /* Randkleur van cart-items */
+    border-radius: 5px; /* Ronde hoeken voor cart-items */
+}
+
+.cart-item img {
+    width: 50px; /* Breedte van de afbeelding in cart-items */
+    height: 50px; /* Hoogte van de afbeelding in cart-items */
+    margin-right: 10px; /* Ruimte rechts van de afbeelding */
+}
+
+.cart-item button {
+    margin-left: 5px; /* Ruimte links van de verwijderknop */
+    cursor: pointer; /* Cursor verandert in pointer bij hover */
+}
+
+
+nav a{
+    font-size: 20px;
+    margin-left: 40px;
+    font-weight: 500px;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+    color: #000000;
+    border-bottom: 3px solid #2A9D8F;
+
+}
+
+nav a:hover,
+nav a.active{
+    color: #000000;
+    border-bottom: 3px solid #2A9D8F;
+}

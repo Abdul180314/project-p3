@@ -1,0 +1,22 @@
+[
+    {
+        "name": "NAME PRODUCT 1",
+        "price": "$200",
+        "image": "louis-vuitton-lv-lovers--LP0276_PM2_Front view.png"
+    },
+    {
+        "name": "NAME PRODUCT 2",
+        "price": "$150",
+        "image": "product2-image.png"
+    },
+    {
+        "name": "NAME PRODUCT 3",
+        "price": "$300",
+        "image": "product3-image.png"
+    },
+    {
+        "name": "NAME PRODUCT 4",
+        "price": "$250",
+        "image": "product4-image.png"
+    }
+]
